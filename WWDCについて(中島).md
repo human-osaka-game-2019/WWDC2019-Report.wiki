@@ -15,8 +15,6 @@ WWDC(2019)で発表されたもの
 オプションでコロコロと動かせるキャスターを本体下部に取り付け可能!!
 5,999ドル（約65万円）から販売中!!!  
 
-![jks-w1280_.jpg](C:\Users\81804\Desktop\png画像 "jks-w1280_.jpg")
-
 ## 2. watchOS  
 watchOSは（Apple）により開発された、Apple Watchの[モバイルオペレーティングシステム](https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0)であり、[iOSオペレーティングシステム](https://ja.wikipedia.org/wiki/IOS_(%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB))をベースとしているので、iOSと共通の機能が多い。  
 - **App Storeが追加**  
