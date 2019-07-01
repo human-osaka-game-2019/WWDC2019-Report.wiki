@@ -4,9 +4,9 @@
 - 写真アプリにおける写真・動画編集機能の強化  
 
 # MacPro
-- 最大28コアIntel Xeon
-- 1.5TBまで拡張可能メモリ
-- 8つのPCI Express拡張スロット
+- 最大**28コアIntel Xeon**
+- **1.5TB**まで拡張可能メモリ
+- 8つの**PCI Express拡張スロット**
 - 価格は5999$~
 <img width="640" alt="" src="https://assets.media-platform.com/gizmodo/dist/images/2019/06/04/Snap_2019-6-4_3-41-54_No-00-1-w1280.jpg">
 
