@@ -1,13 +1,15 @@
 # WWDC概要
 - WWDC(**Worldwide Developers Conference:世界開発者会議**)とは、Appleが主催する開発者向けのイベント
 - WWDCではApple関連製品の技術説明、CEO(Chief Executive Officer:企業の最高経営責任者)らによる**基調講演、新製品発表**が行われる
-> WWDCとは何？ Weblio辞書
+> WWDCとは何？ Weblio辞書  
 
 # tvOS 13
-- **マルチアカウントログイン**に対応
-- **PlayStation4、Xbox One**コントローラーに対応
-- **Apple Music**のマルチユーザー対応
-- **Apple TV**アプリと連携
+- **PlayStation4、Xbox One**コントローラーに対応  
+   ➡Apple Arcade(ゲームが遊び放題の新サービス)のゲームが楽しめる
+- **Apple Music**のマルチユーザー対応  
+   ➡各ユーザー毎の異なるプレイリストの作成が可能
+- **Apple TV**アプリと連携  
+   ➡自分好みの見たい番組を設定
 
 # watchOS 6
 - Apple Store全体がApple Watchからアクセス可能
