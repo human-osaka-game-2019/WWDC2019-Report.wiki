@@ -1,3 +1,8 @@
+# WWDC概要
+- WWDC(**Worldwide Developers Conference:世界開発者会議**)とは、Appleが主催する開発者向けのイベント
+- WWDCではApple関連製品の技術説明、CEO(Chief Executive Officer:企業の最高経営責任者)らによる**基調講演、新製品発表**が行われる
+> WWDCとは何？ Weblio辞書
+
 # tvOS 13
 - **マルチアカウントログイン**に対応
 - **PlayStation4、Xbox One**コントローラーに対応
@@ -41,6 +46,7 @@
 <img width="640" alt="" src="https://assets.media-platform.com/gizmodo/dist/images/2019/06/04/Snap_2019-6-4_3-39-29_No-00-1-w1280.jpg">
 
 #### 外部参照サイト
+- [WWDCとは何？ Weblio辞書](https://www.weblio.jp/content/WWDC)
 - [Apple Special Event. June 3, 2019.](https://www.apple.com/apple-events/june-2019/)
 - [GIZMODO [【更新終了】新｢Mac Pro｣｢iPadOS｣が発表!! Apple WWDC 2019 キーノート リアルタイム更新]](https://www.gizmodo.jp/2019/06/wwdc-2019-liveblog.html)
 ###### tvOS13
