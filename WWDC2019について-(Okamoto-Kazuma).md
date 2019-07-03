@@ -12,14 +12,18 @@
    ➡自分好みの見たい番組を設定
 
 # watchOS 6
-- Apple Store全体がApple Watchからアクセス可能
-- ボイスメモ、電卓アプリなどの**Apple Watch専用アプリ**
-- ウォッチフェイスのデザインの増加
+- Apple Store全体がApple Watchからアクセス可能(AppStore for Apple Watch)  
+   ➡iPhoneを使わずアプリ購入、インストールをApple Watchのみで完結させられる
+- ボイスメモ、電卓アプリなどの**Apple Watch専用アプリ**  
+   ➡Apple Watchに必要不可欠だったiPhoneが不要に  
+- 「WatchFace」のデザインの追加  
 <img width="640" alt="" src="https://assets.media-platform.com/gizmodo/dist/images/2019/06/04/Snap_2019-6-4_2-13-43_No-00-w1280.jpg">
 
 # iOS 13
 - **ダークモード**の実装  
-- Apple IDを利用した各種WEBサービへのFace IDやTouch IDでのログイン  
+   ➡音楽、カレンダー、メッセージなどのネイティブアプリがダークモードをサポート  
+- Apple IDを利用した各種WEBサービへのFace IDやTouch IDでのログイン 
+   ➡ユーザー情報やメールアドレスのランダム生成によるプライバシー保護 
 - 写真アプリにおける写真・動画編集機能の強化  
 <img width="640" alt="" src="https://techcrunchjp.files.wordpress.com/2019/06/2019-06-04-wwdc2019-20190603173111_777999.jpg?w=736&zoom=2">
 
