@@ -41,5 +41,11 @@
 |iPhone6SPlus   |iPhoneSE       |iPodtouch(7世代）|
 
 
+***
+
+
+## 2. AirPods
+  
+
 
 
