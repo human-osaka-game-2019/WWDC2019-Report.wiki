@@ -1,4 +1,4 @@
- # WWDCとは
+*  # WWDCとは
 **WWDC**([英](https://ja.wikipedia.org/wiki/%E8%8B%B1%E8%AA%9E)：Worldwide Developers Conference)
 
 [applel](https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB_(%E4%BC%81%E6%A5%AD))
@@ -45,7 +45,11 @@
 
 
 ## 2. AirPods
-  
+ * ### Announce Messages
+    この新機能は、iPhoneで受信したメッセージをAirPodsがSiriを使って読み上げてくれる機能である。そして、装着者はそのまま喋ることによってメッセージをそのまま送信する事が可能になった為、料理中やジムでトレーニングしている時でさえ返信が可能である。
+
+   
+
 
 
 
