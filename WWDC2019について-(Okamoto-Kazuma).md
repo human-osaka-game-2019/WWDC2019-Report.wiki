@@ -22,15 +22,17 @@
 # iOS 13
 - **ダークモード**の実装  
    ➡音楽、カレンダー、メッセージなどのネイティブアプリがダークモードをサポート  
-- Apple IDを利用した各種WEBサービへのFace IDやTouch IDでのログイン 
-   ➡ユーザー情報やメールアドレスのランダム生成によるプライバシー保護 
+- Apple IDを利用した各種WEBサービへのFace IDやTouch IDでのログイン  
+   ➡ユーザー情報やメールアドレスのランダム生成によるプライバシー保護  
 - 写真アプリにおける写真・動画編集機能の強化  
 <img width="640" alt="" src="https://techcrunchjp.files.wordpress.com/2019/06/2019-06-04-wwdc2019-20190603173111_777999.jpg?w=736&zoom=2">
 
 # iPadOS
 - Safariでデスクトップ版Webサイトが表示可能に
-- **Split Viewの進化**により同じアプリのウィンドウを2つ並べて表示可能
-- USBメモリやSDカードの中をファイルアプリからプレビュー可能
+- **Split Viewの進化**により同じアプリのウィンドウを2つ並べて表示可能  
+   ➡メールアプリの2画面表示では、メール内の画像をドラッグ＆ドロップで貼り付け可能
+- USBメモリやSDカードの中をファイルアプリからプレビュー可能  
+   ➡USBメモリに入れたファイルをiPadで直接読み込み
 <img width="640" alt="" src="https://assets.media-platform.com/gizmodo/dist/images/2019/06/04/Snap_2019-6-4_3-6-25_No-00-1-w1280.jpg">
 
 # macOS 10.15
@@ -41,7 +43,8 @@
 # MacPro
 - 最大**28コアIntel Xeon**
 - **1.5TB**まで拡張可能メモリ
-- 8つの**PCI Express拡張スロット**
+- 8つの**PCI Express拡張スロット**  
+   ➡カスタマイズや拡張が思いのままに構成可能
 - 価格は5999$~
 <img width="640" alt="" src="https://assets.media-platform.com/gizmodo/dist/images/2019/06/04/Snap_2019-6-4_3-41-54_No-00-1-w1280.jpg">
 
