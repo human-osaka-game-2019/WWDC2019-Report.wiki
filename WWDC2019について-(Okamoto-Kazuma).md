@@ -9,49 +9,67 @@
 - **Apple Music**のマルチユーザー対応  
    ➡各ユーザー毎の異なるプレイリストの作成が可能
 - **Apple TV**アプリと連携  
-   ➡自分好みの見たい番組を設定
+   ➡自分好みの見たい番組を設定  
+
+`そもそも使ったことがないので、どれだけ魅力的かわかりづらい`
 
 # watchOS 6
 - Apple Store全体がApple Watchからアクセス可能(AppStore for Apple Watch)  
-   ➡iPhoneを使わずアプリ購入、インストールをApple Watchのみで完結させられる
+   ➡iPhoneを使わずアプリ購入、インストールをApple Watchのみで完結させられる  
+`Apple Watchが独立したのはいいが、今後使う予定はない`
 - ボイスメモ、電卓アプリなどの**Apple Watch専用アプリ**  
    ➡Apple Watchに必要不可欠だったiPhoneが不要に  
+`手軽に使えるのは悪くないが、これらのアプリはスマートフォンがあれば十分だろう`
 - 「WatchFace」のデザインの追加  
+`結局、デザインを増やしてもそんなに需要はない気がする`
 <img width="640" alt="" src="https://assets.media-platform.com/gizmodo/dist/images/2019/06/04/Snap_2019-6-4_2-13-43_No-00-w1280.jpg">
 
 # iOS 13
 - **ダークモード**の実装  
    ➡音楽、カレンダー、メッセージなどのネイティブアプリがダークモードをサポート  
+`非常にありがたい機能だが、もう少し早く実装できなかったのかと思う`
 - Apple IDを利用した各種WEBサービへのFace IDやTouch IDでのログイン  
    ➡ユーザー情報やメールアドレスのランダム生成によるプライバシー保護  
+`どれほど信頼できるかはわからないが、とりあえずうれしい`
 - 写真アプリにおける写真・動画編集機能の強化  
+`そんな細かな設定を使ってまで写真を撮りたいとは思わない`
 <img width="640" alt="" src="https://techcrunchjp.files.wordpress.com/2019/06/2019-06-04-wwdc2019-20190603173111_777999.jpg?w=736&zoom=2">
 
 # iPadOS
-- Safariでデスクトップ版Webサイトが表示可能に
+- Safariでデスクトップ版Webサイトが表示可能に  
 - **Split Viewの進化**により同じアプリのウィンドウを2つ並べて表示可能  
-   ➡メールアプリの2画面表示では、メール内の画像をドラッグ＆ドロップで貼り付け可能
+   ➡メールアプリの2画面表示では、メール内の画像をドラッグ＆ドロップで貼り付け可能  
+`iPadさえあれば仕事ができるという環境に近づいた気がする`
 - USBメモリやSDカードの中をファイルアプリからプレビュー可能  
-   ➡USBメモリに入れたファイルをiPadで直接読み込み
+   ➡USBメモリに入れたファイルをiPadで直接読み込み  
+`今まで重くなる原因だった大きなファイルなどをUSB経由で使えるのでとても便利`
 <img width="640" alt="" src="https://assets.media-platform.com/gizmodo/dist/images/2019/06/04/Snap_2019-6-4_3-6-25_No-00-1-w1280.jpg">
 
 # macOS 10.15
 - OSネームが｢**Catalina**｣に変更
 - iPadをサブディスプレイ化できる｢**Sidecar**｣
-- iPadアプリのソースコードからmacOSアプリをビルドできる｢**Project Catalyst**｣
+- iPadアプリのソースコードからmacOSアプリをビルドできる｢**Project Catalyst**｣  
+
+`iPadを使ったマルチディスプレイは言うまでもなく便利だろう`
 
 # MacPro
 - 最大**28コアIntel Xeon**
 - **1.5TB**まで拡張可能メモリ
 - 8つの**PCI Express拡張スロット**  
    ➡カスタマイズや拡張が思いのままに構成可能
-- 価格は5999$~
+- 価格は5999$~  
+
+`一体、誰をターゲットにしたものなのか？`  
+
 <img width="640" alt="" src="https://assets.media-platform.com/gizmodo/dist/images/2019/06/04/Snap_2019-6-4_3-41-54_No-00-1-w1280.jpg">
 
 # Pro Display XDR
 - 32インチ、**Retina 6Kディスプレイ**
 - 明るさ1000ニット
-- P3色域対応
+- P3色域対応  
+
+`鮮やかな色彩を表現できるということだろうが、興味は惹かれない`  
+
 <img width="640" alt="" src="https://assets.media-platform.com/gizmodo/dist/images/2019/06/04/Snap_2019-6-4_3-39-29_No-00-1-w1280.jpg">
 
 #### 外部参照サイト
