@@ -4,6 +4,9 @@
 WWDCは、[Apple](https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB_(%E4%BC%81%E6%A5%AD))が技術者・開発者を主な対象とし、  最新技術の説明を行うために開催しているイベントのことである。  
 ちなみにAppleの現CEOは[ティムクック](https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A3%E3%83%A0%E3%83%BB%E3%82%AF%E3%83%83%E3%82%AF)である。
 
+↓ティム・クック
+![](https://github.com/ShoumaNakajima/Texture/blob/master/%E3%83%86%E3%82%A3%E3%83%A0%E3%83%BB%E3%82%AF%E3%83%83%E3%82%AF.jpg)
+
 WWDC(2019)で発表されたもの
 ---
 ## 1.  MacPro  
@@ -15,6 +18,7 @@ WWDC(2019)で発表されたもの
 オプションでコロコロと動かせるキャスターを本体下部に取り付け可能!!
 5,999ドル（約65万円）から販売中!!!  
 
+![MacPro](https://github.com/ShoumaNakajima/Texture/blob/master/macpro.jpg)
 ## 2. watchOS  
 watchOSは（Apple）により開発された、Apple Watchの[モバイルオペレーティングシステム](https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0)であり、[iOSオペレーティングシステム](https://ja.wikipedia.org/wiki/IOS_(%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB))をベースとしているので、iOSと共通の機能が多い。  
 - **App Storeが追加**  
@@ -31,6 +35,10 @@ Apple Watchから直接アプリを買ったりインストールしたりでき
 
 - **ウォッチフェイスのデザインが増えた。**  
 
+↓新しいウォッチフェイスのデザイン
+![](https://github.com/ShoumaNakajima/Texture/blob/master/AppleFace.jpg)
+
+
 - [プリインストール](https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AA%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)**されているアプリ**  
 ボイスメモ、電卓，オーディオブックが追加される。  
   - 電卓では割り勘の計算も可能!!!  
@@ -42,6 +50,8 @@ iPhone、iPad、iPod Touchで動作する「iOS 13」になる。
 
 - **ダークモード対応**  
 **ダークモードは目が疲れにくくなる**だけでなく、**バッテリー持続時間を長くする**場合もあり日の出などの特定の時刻に合わせて自動的にオンにすることもできる。  
+
+![](https://github.com/ShoumaNakajima/Texture/blob/master/ios%20DrakMode.jpg)
 
 - **Face IDのロック解除が速く**  
 アプリケーションのダウンロードサイズが**最大50%削減**され、これによりアプリケーションのアップデートのサイズが**60%以上小さく**なり、アプリケーションの起動スピードが**最大2倍速**になる。
@@ -55,6 +65,8 @@ Appleでサインインは、Face IDまたはTouch IDでユーザーが簡単に
 新しい編集ツールにより適用、調整、一目で確認することが簡単になり、写真編集がより[包括的](https://www.weblio.jp/content/%E5%8C%85%E6%8B%AC%E7%9A%84)かつ直感的になる。
 ほとんどの写真編集ツールがビデオ編集でも利用できるようになるため、写真アプリケーションの中で回転、トリミング、フィルタの適用が可能になった。
 
+![](https://github.com/ShoumaNakajima/Texture/blob/master/ios%20picture.jpg)
+
 - **マップアプリがより詳細に**  
 Appleの新しいマップと**Look Around機能**が登場  
 
@@ -62,6 +74,9 @@ Appleの新しいマップと**Look Around機能**が登場
 2019年現在は米国だけだが、2020年にはほかの国でも利用可能となる。  
 
   - Look Around機能は新しいベースマップと高解像度3D写真を活用し、都市の街路レベルの美しい画像をスムーズに表示できる。  
+
+![](https://github.com/ShoumaNakajima/Texture/blob/master/apple%20map.jpg)
+
 - **ARKit 3**  
 **People Occlusion**、**Motion Capture**、**Collaborative Sessions**が新機能である。
 
@@ -112,6 +127,8 @@ tvOS は、アップルがApple TV向けに開発・提供するオペレーテ�
 - **XboxとPlayStationのゲームコントローラに対応**  
 [Xbox One S](https://ja.wikipedia.org/wiki/Xbox_One)と[PlayStation DualShock 4](https://ja.wikipedia.org/wiki/DUALSHOCK)に対応した。  
 
+![](https://github.com/ShoumaNakajima/Texture/blob/master/xbox-ps4-controllers.jpg)
+
 ## 6.Pro Display XDR  
 Apple純正の新しいモニターで、
 32[インチ](https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%81)、  
@@ -120,3 +137,5 @@ Apple純正の新しいモニターで、
 [コントラスト比](https://www.kddi.com/yogo/%E3%83%9E%E3%83%AB%E3%83%81%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2/%E3%82%B3%E3%83%B3%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88%E6%AF%94.html)が1,000,000:1  
 P3[色域](https://ja.wikipedia.org/wiki/%E8%89%B2%E5%9F%9F)対応し、、画面を回転させ縦置きも可能に!!!  
 通常モデルが4999ドル(約54万円)でナノテクスチャーガラスを採用するモデルは5999ドル(約65万円)で発売!!!
+
+![](https://github.com/ShoumaNakajima/Texture/blob/master/Pro%20Display%20XDR.jpg)
