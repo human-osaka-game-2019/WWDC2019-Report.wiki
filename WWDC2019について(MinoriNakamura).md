@@ -1,5 +1,7 @@
 ## [WWDC](https://ja.wikipedia.org/wiki/Worldwide_Developers_Conference)とは
-[Apple](https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB_(%E4%BC%81%E6%A5%AD))が毎年開催する、開発者向けイベントである。   
+[Apple](https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB_(%E4%BC%81%E6%A5%AD))が毎年開催する、開発者向けイベントである。
+   ![1](https://user-images.githubusercontent.com/51075129/62262353-53a33180-b453-11e9-8f5a-b6d6da1ff9da.jpg)
+
 W,W,D,Cは、それぞれ   
 **Worldwide　→　世界**   
 **Developers　→　開発者**   
@@ -10,16 +12,19 @@ W,W,D,Cは、それぞれ
 ## 発表されたこと
 今回のWWDC2019で発表されたことを、発表順に紹介していこうと思う   
 ### [tv OS 13](https://av.watch.impress.co.jp/docs/news/1188223.html)   
+![4](https://user-images.githubusercontent.com/51075129/62262099-813bab00-b452-11e9-97fa-7ccd1c22e169.jpg)
 [**tv OS**](https://ja.wikipedia.org/wiki/TvOS)とは
 Appleが[Apple TV](https://ja.wikipedia.org/wiki/Apple_TV)向けに開発、提供する[オペレーティングシステム](https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0)である。   
-#### tv OS 13には  　
+#### tv OS 13  　
 - **マルチアカウント**に対応
 - [**Xbox One**](https://ja.wikipedia.org/wiki/Xbox)/[**PS4**](https://ja.wikipedia.org/wiki/PlayStation_4)のコントローラー対応
 
 ### [watch OS 6](https://www.apple.com/jp/watchos/watchos-preview/)
+![3](https://user-images.githubusercontent.com/51075129/62262249-fa3b0280-b452-11e9-8187-91cfc9a24098.jpg)
+
 [**watch OS**](https://ja.wikipedia.org/wiki/WatchOS)とは   
 Appleにより開発された、[Apple Watch](https://ja.wikipedia.org/wiki/Apple_Watch)のモバイルオペレーティングである。   
-#### watch OS 6には
+#### watch OS 6
 - 月経周期アプリ「**Cycle Tracking**」
 - [App Store](https://ja.wikipedia.org/wiki/App_Store)に単独でアクセス可能
 - **watch fase**のデザインが追加
@@ -27,6 +32,8 @@ Appleにより開発された、[Apple Watch](https://ja.wikipedia.org/wiki/Appl
 - **Streaming Audio API**が公開
 
 ### [iOS 13](https://www.apple.com/jp/ios/ios-13-preview/)
+![2](https://user-images.githubusercontent.com/51075129/62262190-c069fc00-b452-11e9-9bb4-3bf7c1b23768.jpg)
+
 [**iOS**](https://ja.wikipedia.org/wiki/IOS_(%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB))とは
 Appleが開発、提供するオペレーティングシステム（組み込みプラットフォーム）である。   
 #### iOS 13
@@ -37,6 +44,8 @@ Appleが開発、提供するオペレーティングシステム（組み込み
 - **ARKit3**の導入
 
 ### [iPad OS](https://www.apple.com/jp/ipados/ipados-preview/?&mtid=20925kvq40403&aosid=p238&mnid=st2mHvN2q-dc_mtid_20925kvq40403_pcrid_357550741650_&cid=wwa-jp-kwgo-ipad-slid-&anonymizeip=set)
+![5](https://user-images.githubusercontent.com/51075129/62262286-10e15980-b453-11e9-9ead-04aa7d11bfce.jpg)
+
 **iPad OS**とは
 Appleが開発、提供するiPad専用のオペレーティングシステムである。
 #### iPad OS
@@ -46,6 +55,8 @@ Appleが開発、提供するiPad専用のオペレーティングシステム�
 - USB、SDの中をファイルアプリをビルドできる**「Project Catalyst」**   
 
 ### [Mac Pro](https://www.apple.com/jp/mac-pro/)
+![6](https://user-images.githubusercontent.com/51075129/62262292-1f2f7580-b453-11e9-9765-a46ae7596078.jpg)
+
 **Mac Pro**とは
 Appleが開発、提供する**デスクトップパソコン**である。  　 
 #### Mac Pro
@@ -55,6 +66,8 @@ Appleが開発、提供する**デスクトップパソコン**である。  　
 - **5,999ドル**(約65万)
 
 ### [Pro Display XDR](https://www.apple.com/jp/pro-display-xdr/)
+![7](https://user-images.githubusercontent.com/51075129/62262312-366e6300-b453-11e9-811d-325b528ee2d4.jpg)
+
 **Pro Display XDR**とは
 Appleが提供開発するApple純正の**新モニター**である。
 #### ProDisplay XDR
