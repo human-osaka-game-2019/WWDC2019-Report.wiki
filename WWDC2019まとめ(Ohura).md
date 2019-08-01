@@ -7,7 +7,8 @@ Worldwide Devel opers Conference の略
 通例では夏頃に５日間に渡って開催されている。  
 主にmacOS及びiOSのソフトウェア開発者向けのイベントであり、  
 参加者の多くはプログラマやシステムエンジニア、システムアドミニストレータなどである。  
-## 今年、発表された内容について ##
+## 今年、発表された内容について ##  
+![iTunes](https://github.com/KazumaOhura/PictureBox/blob/master/WWDC/iTunes.jpg "iTunes")
 ### tvOS13 (AppleTV) ###
 * マルチアカウントログインに対応 。  
 * XboxOne/PS4のコントローラーに対応。  
@@ -39,6 +40,9 @@ Worldwide Devel opers Conference の略
 
 * マップアプリがより詳細に。
 2019年末に地図アプリがより使い勝手がよくなる。(アメリカ)
+
+* ARKitを用いた実機画像  
+![ARKit](https://github.com/KazumaOhura/PictureBox/blob/master/WWDC/ARKits.jpg "ARKit")
 
 ### iPadOS(iPad) ###
 * iPad専用のOS
@@ -83,7 +87,8 @@ Worldwide Devel opers Conference の略
 
 * 今年秋に発売
 
-* その見た目から「おろし金」とも言われている
+* その見た目から「おろし金」とも言われている  
+![Mac](https://github.com/KazumaOhura/PictureBox/blob/master/WWDC/MacPro.jpg "Mac")
 
 ### Pro Display XDR(新型モニター) ###
 
@@ -102,4 +107,12 @@ Worldwide Devel opers Conference の略
 
 * P3色域対応  
 >P3カラーとは新たに定義・運用されることになった「Displaly P3」」カラースペース。  
-普通(PC等)はsRGBやCMYKを使っているがこれとは別にAppleが作り出したカラスペースがP3カラーである。
+普通(PC等)はsRGBやCMYKを使っているがこれとは別にAppleが作り出したカラスペースがP3カラーである。  
+
+![HardWare](https://github.com/KazumaOhura/PictureBox/blob/master/WWDC/HardWare.jpg "HardWare")
+
+## 所感 ##
+個人的にMacを使っているわけでもなくAppleWatchを使っているわけでもないので何のメリットもなくデメリットもないが機能的にはそこまで特筆すべき点がない。ただ、ハードウェア面でいうと新しいハイスペックPCとモニターが出てきたが、値段が一般人向けではない。  
+仮にサーバーやワークステーションとして使うという考え方もできるがそれなら普通にラックサーバーなどを買ってOSもLinuxでいいと思う。なのでこれを買うのは金が余るほどの金持ちか物凄いApple信者の二択になるだろう。  
+それに、中身はXeonやRadeonなので多分自作したほうが安くなるだろうしAppleであるメリットがない。しかし、ディスプレイに監視は純正の新しいモニタであり、解像度やコントラストはよいと言える。だが、32インチは大きすぎるような気もする。  
+結論として、Appleは性能で売っているのではなくブランドや使いやすさで稼いでると思う。
