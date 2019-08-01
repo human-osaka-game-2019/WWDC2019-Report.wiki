@@ -23,6 +23,8 @@
     さらに、SMBによるファイル共有機能の追加、そしてフォルダーのZip/UnZip対応に至るまで、ファイル管理周りの使い勝手が徹底的に改善されています。  
     iCloudでは、フォルダー単位での共有にも対応しています。
 
+[![Image from Gyazo](https://i.gyazo.com/ea2eb52a527ff6a6445f3300cff681bb.png)](https://gyazo.com/ea2eb52a527ff6a6445f3300cff681bb)
+
 ---
 
  ## tvOS 13
@@ -34,6 +36,8 @@
 * ### Xbox One/PS4のコントローラーに対応
     多くのタイトルがゲームコントローラーでも遊べて、tvOS 13ではXboxOne SとPlayStation 4(DUALSHOCK 4)のコントローラーにも対応。App StoreでApple Arcadeや他のゲームで利用可能としている。
     ~~買わないけど~~
+
+[![Image from Gyazo](https://i.gyazo.com/ad9246492f1bf927a6be23982ef552bf.png)](https://gyazo.com/ad9246492f1bf927a6be23982ef552bf)
 
 ### そもそもAPPLETVとは、どのような      機能を売りにしているのでしょうか　 
 
@@ -61,6 +65,8 @@ apple tvOS [参照](https://www.earlyteches.com/2017/07/apple-tv-3-function/)
 ## macOS 10.15
 
 * ### OSネームは｢Catalina｣になりました。
+
+[![Image from Gyazo](https://i.gyazo.com/31741bc22c700e4720a49bce9763f46b.png)](https://gyazo.com/31741bc22c700e4720a49bce9763f46b)
 
 * ### iPadをサブディスプレイ化できる｢Sidecar｣  
 
@@ -114,6 +120,8 @@ apple watchならではの楽しみ方の一つでありますね
 使い方次第でリアルタイムで情報が流れてくる便利なツールとなるのであまり削除したくはない気持ちがあるので  
 iPhoneを使わないときはカバンの中にしまい通知はAppleWatchで受け取るというライフスタイルに変更する為です
 
+[![Image from Gyazo](https://i.gyazo.com/04cd5fa1aa7f61ae7a5bec1461935c74.png)](https://gyazo.com/04cd5fa1aa7f61ae7a5bec1461935c74)
+
 ~~充電持たないし形独特だし通知きても返信しにくいから買わないけど~~
 
 ---
@@ -140,6 +148,8 @@ iPhoneを使わないときはカバンの中にしまい通知はAppleWatchで�
 * ### 別名｢おろし金｣とも言われる  
     前面と背面は独自にデザインされた通気孔で埋められており  
     以前のMac Proの設計に感心しなかった人たちにとって、Mac Pro 2019の設計ははるかに工業的でモジュラーです。艶消しのアルミニウムとヒートシンクの穴が外殻を覆っていることで、Mac Proの学習はより伝統的になっています。残念ながら、それは工業用チーズおろし金のように見えます
+
+[![Image from Gyazo](https://i.gyazo.com/fd32dc8913173658a23449c3fd1df5b8.png)](https://gyazo.com/fd32dc8913173658a23449c3fd1df5b8)
 
 ---
 
@@ -169,7 +179,9 @@ FaceIDを認識速度を30%高速化
 ---
 
 
-##
+## ProDisprayDXR
+
+[![Image from Gyazo](https://i.gyazo.com/131de0db6d4d8d93df05529557c51d55.png)](https://gyazo.com/131de0db6d4d8d93df05529557c51d55)
 
 **人の目がとらえる明るさと暗さのコントラストは、ディスプレイで再現するのが非常に困難です。  
 この事実が、ハイダイナミックレンジ（HDR）の開発につながりました。  
@@ -189,5 +201,18 @@ FaceIDを認識速度を30%高速化
 ### **世界最高のプロ向けディスプレイである**
 
 Pro Display XDRは偏光子技術によって正面以外からでも広い視野角で同じように正確な色でコンテンツを確認できる。反射防止コーティング技術で反射率を下げてグレアを抑制。さらに光の反射を抑えられないような厳しい環境向けに、ディスプレイ表面のガラスにナノレベルの微細なエッチングを施す「ナノテクスチャー」と呼ばれるマット(非光沢)オプションも提供する
+
+---
+
+## 所感
+
+以前からAPPLEのosにはあまり興味はなく  
+ただ無駄をそぎ落としたような新しいデザインが好き  
+という理由でiPhoneを使用していました。
+
+ですが以前に、開発者向けのLinuxと一般的なWindowsとの間の位置づけと聞きmacに興味を持ちました。  
+調べるとそれぞれに長所や短所があり、環境や自分の作業にあったosを選ぶべきだと痛感ました。  
+その中でもmac osは中間的ポジションでよく言えばいいとこ取りなosだと分かり、  
+中途半端な部分をあるが利便さが勝るので街中での利用者が多いことの裏付けになっていると思いました。
 
 [WWDC 2019 参照 URL](https://www.gizmodo.jp/2019/06/wwdc-2019-liveblog.html)
