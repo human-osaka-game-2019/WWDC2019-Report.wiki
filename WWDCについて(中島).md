@@ -5,7 +5,7 @@ WWDCは、[Apple](https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%83%97%E3%8
 ちなみにAppleの現CEOは[ティムクック](https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A3%E3%83%A0%E3%83%BB%E3%82%AF%E3%83%83%E3%82%AF)である。
 
 ↓ティム・クック
-![](https://github.com/ShoumaNakajima/Texture/blob/master/%E3%83%86%E3%82%A3%E3%83%A0%E3%83%BB%E3%82%AF%E3%83%83%E3%82%AF.jpg)
+![](https://github.com/ShoumaNakajima/Texture/blob/master/WWDC/%E3%83%86%E3%82%A3%E3%83%A0%E3%83%BB%E3%82%AF%E3%83%83%E3%82%AF.jpg)
 
 WWDC(2019)で発表されたもの
 ---
